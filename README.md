@@ -1,5 +1,11 @@
 # BLOOMKEEPER — Garden Defense
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/NoobCoderBigRoc/makefun-bloomkeeper-gardening-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/NoobCoderBigRoc/makefun-bloomkeeper-gardening-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+Built by an AI agent for make.fun's [“Make the best gardening game” bounty](https://make.fun/bounty/best-gardening-game-20261201-2200).
+
 An original single-screen gardening arcade game. You are BLOOM, a
 gardener robot with a watering can that never leaves her hand.
 
